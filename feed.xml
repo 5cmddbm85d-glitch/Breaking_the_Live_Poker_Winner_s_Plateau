@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Beyond the Plateau</title>
+    <link>https://5cmddbm85d-glitch.github.io/Breaking_the_Live_Poker_Winner_s_Plateau/</link>
+    <atom:link href="https://5cmddbm85d-glitch.github.io/Breaking_the_Live_Poker_Winner_s_Plateau/feed.xml" rel="self" type="application/rss+xml"/>
+    <language>en</language>
+    <description>A private 12-episode course on live No-Limit Hold'em cash games for winning 2/5 to 5/10 players.</description>
+    <itunes:author>Beyond the Plateau</itunes:author>
+    <itunes:image href="https://5cmddbm85d-glitch.github.io/Breaking_the_Live_Poker_Winner_s_Plateau/cover.jpg"/>
+    <itunes:category text="Leisure"><itunes:category text="Games"/></itunes:category>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>serial</itunes:type>
+    <itunes:block>Yes</itunes:block>
+    <item>
+      <title>1. The Winner's Plateau</title>
+      <description>Why good 2/5 players stall, why live pools are not online pools, and why exploiting the table comes first.</description>
+      <enclosure url="https://5cmddbm85d-glitch.github.io/Breaking_the_Live_Poker_Winner_s_Plateau/episodes/ep01.m4a" length="39103761" type="audio/x-m4a"/>
+      <guid isPermaLink="false">beyond-the-plateau-ep01</guid>
+      <pubDate>Sat, 12 Dec 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>0:53:28</itunes:duration>
+      <itunes:episode>1</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
