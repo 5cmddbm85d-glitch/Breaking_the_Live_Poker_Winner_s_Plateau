@@ -1,3 +1,16 @@
 [
- {"n":1,"title":"The Winner's Plateau","desc":"Why good 2/5 players stall, why live pools are not online pools, and why exploiting the table comes first.","file":"ep01.m4a","date":"2026-12-12"}
+ {
+  "n": 1,
+  "title": "The Winner's Plateau",
+  "desc": "Why good 2/5 players stall, why live pools are not online pools, and why exploiting the table comes first.",
+  "file": "ep01.m4a",
+  "date": "2026-12-12"
+ },
+ {
+  "n": 2,
+  "title": "Preflop for the Live Pool",
+  "desc": "Open sizes that fit the table, never open-limping, isolating limpers, raise size as a tell, and tightening the big blind in raked games.",
+  "file": "ep02.m4a",
+  "date": "2026-12-14"
+ }
 ]
